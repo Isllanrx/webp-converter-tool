@@ -1,5 +1,7 @@
 # WEBP Image Converter
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 High-performance client-side image conversion platform for transforming images into the WebP format directly in the browser. The project was modernized from a legacy script into a scalable modular architecture using TypeScript and Vite.
 
 ---
@@ -170,4 +172,4 @@ Vite configuration is automatically detected during deployment.
 
 # License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MITNC-1.0 License](LICENSE).
